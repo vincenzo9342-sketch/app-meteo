@@ -1,0 +1,12 @@
+{
+  "name": "app-meteo-ia",
+  "version": "1.0.0",
+  "description": "Applicazione meteo CLI con supporto multi-citta, caching e test",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "node --test weather.test.js"
+  },
+  "license": "MIT"
+}
